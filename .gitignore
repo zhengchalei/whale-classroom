@@ -1,0 +1,7 @@
+# Keep local service credentials and family records out of future repository commits.
+.env
+data/
+node_modules/
+dist/
+apps/whale_classroom/.dart_tool/
+apps/whale_classroom/build/
