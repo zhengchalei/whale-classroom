@@ -81,7 +81,3 @@ flutter build apk --release --no-pub --target-platform android-arm64 --split-per
 ```
 
 输出为 `build/app/outputs/flutter-apk/app-arm64-v8a-release.apk`，支持 ARM64 安卓设备（API 24+，需要系统 Android WebView）。当前测试包沿用调试签名，正式分发前需换用正式签名。
-
-## 旧版 Web 原型
-
-原 Web 原型保留在项目根目录。仅在需要运行它时，使用 Node.js 24+，从 `.env.example` 准备自己的 `.env`，再运行 `npm install` 和 `npm run dev`。安卓本地版从安装到使用均无需启动它。
